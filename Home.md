@@ -1,14 +1,14 @@
-[Project Zero](https://projectzero.sebgd.com/) is a massively crowdsourced science project exploring a question. **What if we could harness gravity?**
+[Project Zero](https://projectzero.sebgd.com/) invites you to join a massively crowdsourced science project. **What if we could harness gravity?**
 
-Our first step is to work out what we can reliably measure. [Test 001](https://github.com/Smod9/project-zero-research/blob/main/docs/test-001.md) is a proposal. We have no experimental result to report yet.
+Our first question is about pairs of stars. How much does a measurement change when we change the rules for which pairs to include? [Test 001](https://github.com/Smod9/project-zero-research/blob/main/docs/test-001.md) is a proposal. We have no experimental result to report yet.
 
 ## Have 15 minutes?
 
-[Check one catalogue entry against its source](https://github.com/Smod9/project-zero-research/blob/main/docs/start-here.md). Tell us which entry you checked, where you looked, and what you found. A match is useful too. It gives the next person a record they can verify.
+[Check one rule for selecting star pairs](https://github.com/Smod9/project-zero-research/blob/main/docs/start-here.md). Pick a rule from the paper and find the catalogue columns you would need to apply it. Share the page or section, column names and units in [Discussions](https://github.com/Smod9/project-zero-research/discussions). If a column is missing, that’s useful to know too.
 
 ## Help improve the first test
 
-- **Spot a possible source of error?** Describe what it could change and how someone else could check it. [Open an issue](https://github.com/Smod9/project-zero-research/issues/new/choose).
+- **Spot a possible source of error?** Describe what it could change and how someone else could check it. [Open an issue](https://github.com/Smod9/project-zero-research/issues/new?template=systematic.md).
 - **Have a question or an early idea?** Bring it to [Discussions](https://github.com/Smod9/project-zero-research/discussions).
 - **Want to work on the analysis?** Read [how we evaluate ideas](https://github.com/Smod9/project-zero-research/blob/main/docs/learning-loop.md) and [try the synthetic examples](https://github.com/Smod9/project-zero-research/tree/main/learning).
 
